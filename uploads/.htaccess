@@ -1,0 +1,5 @@
+# Prevent direct execution of uploaded content on Apache.
+Options -Indexes
+<FilesMatch "\.(php|phtml|php[0-9]?|phar)$">
+    Require all denied
+</FilesMatch>
